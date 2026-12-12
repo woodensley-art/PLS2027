@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro League Soccer 2027</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  background: linear-gradient(#061c38, #0875a9);
+  min-height: 100vh;
+}
+header { padding: 25px 10px; }
+h1 { color: #ffd447; }
+.menu {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: 18px;
+  max-width: 650px;
+  margin: auto;
+}
+button {
+  min-height: 110px;
+  border: 2px solid #ffd447;
+  border-radius: 14px;
+  background: #102e55;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:active { background: #176b9c; }
+#message {
+  padding: 20px;
+  color: #ffe17b;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>⚽ PRO LEAGUE SOCCER 2027</h1>
+  <p>THE WORLD OF FOOTBALL</p>
+  <p>🪙 1000 Coins | 💎 50 Gems</p>
+</header>
+
+<main class="menu">
+  <button onclick="openMode('Challenge Cup')">🏆<br>Challenge Cup</button>
+  <button onclick="openMode('Amateur Division')">🌍<br>Amateur Division</button>
+  <button onclick="openMode('Bronze Cup')">🥉<br>Bronze Cup</button>
+  <button onclick="openMode('Team')">👕<br>Team</button>
+  <button onclick="openMode('Transfers')">🔄<br>Transfers</button>
+  <button onclick="openMode('Matches')">⚽<br>Matches</button>
+</main>
+
+<div id="message">WELCOME TO PLS 2027!</div>
+
+<script>
+function openMode(mode) {
+  document.getElementById("message").innerText =
+    mode + " - Coming Soon!";
+}
+</script>
+</body>
+</html>
